@@ -5,14 +5,16 @@
 <h3 align="center">Baja videos de X en tu propio cel, con tu propia sesión.</h3>
 
 <p align="center">
-  <img alt="Estado: la beta viene en camino" src="https://img.shields.io/badge/estado-la_beta_viene_en_camino-FCEE0A?style=flat-square&labelColor=000000">
+  <img alt="Estado: beta 0.9.0" src="https://img.shields.io/badge/estado-beta_0.9.0-FCEE0A?style=flat-square&labelColor=000000">
   <img alt="Android 10 para arriba" src="https://img.shields.io/badge/Android-10_pa%27_arriba-FCEE0A?style=flat-square&labelColor=000000">
   <img alt="Anuncios: ni uno" src="https://img.shields.io/badge/anuncios-ni_uno-FCEE0A?style=flat-square&labelColor=000000">
   <img alt="Rastreadores: ni madres" src="https://img.shields.io/badge/rastreadores-ni_madres-FCEE0A?style=flat-square&labelColor=000000">
 </p>
 
+<h3 align="center"><a href="https://github.com/Jaimedtm/x-t4sys-app/releases/download/v0.9.0/x-t4sys-0.9.0.apk">Bájala para Android</a></h3>
+
 > [!NOTE]
-> **Todavía no hay nada para bajar.** La primera beta se está armando. Cuando salga, va a estar en [Releases](https://github.com/Jaimedtm/x-t4sys-app/releases).
+> **Es una beta.** Ya jala en un Xiaomi Mi 9 con Android 10, pero es el único cel donde se ha probado. En [Releases](https://github.com/Jaimedtm/x-t4sys-app/releases) están todas las versiones.
 
 ## Qué pedo con esto
 
