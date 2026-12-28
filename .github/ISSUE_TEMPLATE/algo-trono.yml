@@ -1,0 +1,19 @@
+name: Algo tronó
+description: La app falló o hizo algo raro
+title: "Tronó: "
+body:
+  - type: markdown
+    attributes:
+      value: Aquí todo es público. No pegues contraseñas ni capturas con datos tuyos.
+  - type: input
+    id: version
+    attributes: { label: Versión de la app, placeholder: "0.9.0 (sale hasta abajo de los ajustes)" }
+    validations: { required: true }
+  - type: input
+    id: cel
+    attributes: { label: Tu cel y su Android, placeholder: "Xiaomi Mi 9, Android 10" }
+    validations: { required: true }
+  - type: textarea
+    id: que-paso
+    attributes: { label: Qué estabas haciendo y qué pasó }
+    validations: { required: true }
